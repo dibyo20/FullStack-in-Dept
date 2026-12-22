@@ -1,0 +1,12 @@
+- Architecture Overview
+- VPS Prep
+- Modular MERN app Setup
+- pm2 production Deployment
+- NGINX Prod Config
+- Domain HTTPS
+- Load Balancing and Real-time
+- Security Hardening
+- Monitoring
+- Controlled Failure Drills
+- Automation & CI/CD
+- Walkthrough
